@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">qlinkwatcher</string>
+    <string name="accessibility_service_label">qlinkwatcher Pemantau Tautan Sistem</string>
+    <string name="accessibility_service_description">Layanan pemantau tautan internet real-time tingkat sistem untuk mencatat riwayat URL dari seluruh aplikasi (pesan, media sosial, peramban) secara 100% lokal dan aman di perangkat Anda.</string>
+</resources>

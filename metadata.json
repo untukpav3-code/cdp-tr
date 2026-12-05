@@ -1,0 +1,6 @@
+{
+  "name": "qlinkwatcher",
+  "description": "Aplikasi pencatat dan pemantau aktivitas tautan internet real-time dan aman dengan basis data lokal full offline serta ekspor laporan CSV dan PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
